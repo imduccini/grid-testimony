@@ -1,0 +1,78 @@
+.grid-cards{ 
+    display: grid;
+    gap: 25px;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-areas: 
+     "card1 card1 card2 card5"
+      "card3 card4 card4 card5";
+}
+.grid__card {
+    font-size: 16px;
+    font-weight: 400;
+    font-family: Barlow Semi Condensed;
+    font-weight:500;;
+    padding: 30px 30px;
+    border-radius: 8px;
+    box-shadow: 20px 25px 35px rgba(0, 0, 0,0.3)
+
+
+}
+.grid__card-main-quote {
+    font-weight: 600;
+}
+.card1{
+    grid-area: card1;
+    background-color:   hsl(263, 55%, 52%);
+    color:white;
+    background-image: url('./images/bg-pattern-quotation.svg');
+    background-repeat: no-repeat;
+     background-position: top right 80px;;
+
+}
+.card2{ background-position: top right 80px;
+    grid-area: card2;
+    background-color: hsl(217, 19%, 35%) ;
+    color: white
+}
+.card3{
+    grid-area: card3;
+    background-color: hsl(214, 17%, 92%);
+    color:hsl(217, 19%, 35%)
+}
+.card4{
+    grid-area: card4;
+    background-color: hsl(219, 29%, 14%);
+    color:white
+}
+.card5{
+    grid-area: card5;
+    background-color: hsl(214, 17%, 92%);
+    color:hsl(217, 19%, 35%)
+}
+.grid__card-profile {
+    display:flex;
+    align-items: top;
+    gap: 16px;
+}
+.grid__card-profile-picture{
+    border-radius: 50%;
+    width: 30px;
+    height:30px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+}
+.grid__card-title,
+.grid__card-subtitle {
+  margin: 0; 
+}
+
+    @media (max-width: 720px) {
+        .grid-cards {
+            grid-template-columns: 1fr;
+            grid-template-areas:
+            "card1"
+            "card2"
+            "card3"
+            "card4"
+            "card5";
+        }
+    }
